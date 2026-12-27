@@ -1,0 +1,28 @@
+/**
+ * @name Portal
+ * @author kaiwendev
+ * @description A pillar of light opens in the dark. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: portal;
+  --bg-overlay-opacity: 0.28;
+
+  --bg-top: #120819;
+  --bg-bottom: #050208;
+  --bg-glow: transparent;
+
+  --accent: #e59bff;
+  --text: #fcf3ff;
+  --muted: #c8b0d3;
+  --faint: #9983a4;
+  --ink: #1c0626;
+
+  --surface-bg: rgba(229, 155, 255, 0.1);
+  --surface-border: rgba(229, 155, 255, 0.16);
+
+  --button-active-bg: #e59bff;
+  --button-active-color: #1c0626;
+  --play-bg: #e59bff;
+  --play-color: #1c0626;
+}

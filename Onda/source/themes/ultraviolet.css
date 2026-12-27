@@ -1,0 +1,28 @@
+/**
+ * @name Ultraviolet
+ * @author kaiwendev
+ * @description Violet light bursts out of the dark. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: ultraviolet;
+  --bg-overlay-opacity: 0.36;
+
+  --bg-top: #110722;
+  --bg-bottom: #06020f;
+  --bg-glow: transparent;
+
+  --accent: #b98aff;
+  --text: #f8f2ff;
+  --muted: #bfadd8;
+  --faint: #907eab;
+  --ink: #14062b;
+
+  --surface-bg: rgba(185, 138, 255, 0.1);
+  --surface-border: rgba(185, 138, 255, 0.16);
+
+  --button-active-bg: #b98aff;
+  --button-active-color: #14062b;
+  --play-bg: #b98aff;
+  --play-color: #14062b;
+}

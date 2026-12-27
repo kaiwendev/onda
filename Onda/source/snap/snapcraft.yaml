@@ -1,0 +1,95 @@
+name: onda
+title: Onda
+base: core24
+version: '0.1.8'
+summary: Independent Spotify client with Liquid Glass UI
+description: |
+  Onda is an independent native Spotify client written in Rust with its
+  own playback engine, catalog, and Liquid Glass interface.
+
+  It supports browsing, search, library, playlists, queue/autoplay, lyrics,
+  a 12-band equalizer with effects, local files, MPRIS2 media controls, and
+  Discord Rich Presence.
+grade: stable
+confinement: strict
+license: Proprietary AND MIT AND CC-BY-NC-SA-4.0
+website: https://github.com/kaiwendev/onda
+source-code: https://github.com/kaiwendev/onda
+issues: https://github.com/kaiwendev/onda/issues
+platforms:
+  amd64:
+    build-on: [amd64]
+    build-for: [amd64]
+
+apps:
+  onda:
+    command: bin/Onda
+    extensions: [gnome]
+    common-id: app.onda.Onda
+    desktop: usr/share/applications/app.onda.Onda.desktop
+    plugs:
+      - network
+      - audio-playback
+      - home
+      - removable-media
+      - mpris
+  onda-cli:
+    command: bin/onda-cli
+    plugs:
+      - network
+      - home
+      - removable-media
+
+parts:
+  # The Rust plugin installs rustup as a snap and then does not find it.
+  rust-deps:
+    plugin: nil
+    build-packages:
+      - curl
+    override-build: |
+      curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | \
+        sh -s -- -y --profile minimal --default-toolchain stable
+  onda:
+    after: [rust-deps]
+    plugin: rust
+    source: .
+    rust-channel: "none"
+    # Built with --locked.
+    rust-path:
+      - crates/onda
+      - crates/onda-cli
+    build-packages:
+      - build-essential
+      - pkg-config
+      - libasound2-dev
+      - libssl-dev
+      - libxkbcommon-dev
+      - libwayland-dev
+      - libx11-dev
+      - libvulkan-dev
+      - libzstd-dev
+      - zlib1g-dev
+    stage-packages:
+      - ca-certificates
+      - libasound2t64
+      - libssl3t64
+      - libxkbcommon0
+      - libwayland-client0
+      - libx11-6
+      - libvulkan1
+      - libzstd1
+      - zlib1g
+      - libgcc-s1
+    override-build: |
+      craftctl default
+      install -Dm644 packaging/linux/app.onda.Onda.desktop \
+        "$CRAFT_PART_INSTALL/usr/share/applications/app.onda.Onda.desktop"
+      install -Dm644 packaging/linux/app.onda.Onda.metainfo.xml \
+        "$CRAFT_PART_INSTALL/usr/share/metainfo/app.onda.Onda.metainfo.xml"
+      install -Dm644 assets/onda_logo_512.png \
+        "$CRAFT_PART_INSTALL/usr/share/icons/hicolor/512x512/apps/app.onda.Onda.png"
+      install -Dm644 LICENSE "$CRAFT_PART_INSTALL/usr/share/doc/onda/LICENSE"
+      if [ -f crates/onda-core/src/playplay/data/NOTICE.md ]; then
+        install -Dm644 crates/onda-core/src/playplay/data/NOTICE.md \
+          "$CRAFT_PART_INSTALL/usr/share/doc/onda/PLAYPLAY_NOTICE.md"
+      fi

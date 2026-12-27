@@ -1,0 +1,28 @@
+/**
+ * @name Matcha
+ * @author kaiwendev
+ * @description Soft green silk in slow motion. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: matcha;
+  --bg-overlay-opacity: 0.42;
+
+  --bg-top: #0b1405;
+  --bg-bottom: #040902;
+  --bg-glow: transparent;
+
+  --accent: #b2e082;
+  --text: #f5ffea;
+  --muted: #b7caa2;
+  --faint: #88997a;
+  --ink: #0f1b06;
+
+  --surface-bg: rgba(178, 224, 130, 0.1);
+  --surface-border: rgba(178, 224, 130, 0.16);
+
+  --button-active-bg: #b2e082;
+  --button-active-color: #0f1b06;
+  --play-bg: #b2e082;
+  --play-color: #0f1b06;
+}

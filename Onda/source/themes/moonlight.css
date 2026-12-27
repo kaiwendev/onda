@@ -1,0 +1,28 @@
+/**
+ * @name Moonlight
+ * @author kaiwendev
+ * @description Silver beams turn slowly in the dark. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: moonlight;
+  --bg-overlay-opacity: 0.36;
+
+  --bg-top: #0c0d14;
+  --bg-bottom: #040408;
+  --bg-glow: transparent;
+
+  --accent: #d5d9f0;
+  --text: #f8f9ff;
+  --muted: #b3b7c9;
+  --faint: #868a9d;
+  --ink: #0b0c14;
+
+  --surface-bg: rgba(213, 217, 240, 0.1);
+  --surface-border: rgba(213, 217, 240, 0.16);
+
+  --button-active-bg: #d5d9f0;
+  --button-active-color: #0b0c14;
+  --play-bg: #d5d9f0;
+  --play-color: #0b0c14;
+}

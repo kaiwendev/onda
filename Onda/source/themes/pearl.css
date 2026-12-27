@@ -1,0 +1,28 @@
+/**
+ * @name Pearl
+ * @author kaiwendev
+ * @description The colors of mother of pearl, always shifting. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: pearl;
+  --bg-overlay-opacity: 0.5;
+
+  --bg-top: #1c1626;
+  --bg-bottom: #0c0912;
+  --bg-glow: transparent;
+
+  --accent: #ffb8ec;
+  --text: #fff7fd;
+  --muted: #d3c3da;
+  --faint: #a294ab;
+  --ink: #231427;
+
+  --surface-bg: rgba(255, 184, 236, 0.1);
+  --surface-border: rgba(255, 184, 236, 0.16);
+
+  --button-active-bg: #ffb8ec;
+  --button-active-color: #231427;
+  --play-bg: #ffb8ec;
+  --play-color: #231427;
+}

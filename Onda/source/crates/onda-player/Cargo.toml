@@ -1,0 +1,19 @@
+[package]
+name = "onda-player"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+lab = ["onda-audio/lab"]
+
+[dependencies]
+onda-core = { path = "../onda-core" }
+onda-audio = { path = "../onda-audio" }
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+# Its silent output, so tests of the whole player are not heard.
+onda-audio = { path = "../onda-audio", features = ["lab"] }

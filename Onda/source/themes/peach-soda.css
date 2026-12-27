@@ -1,0 +1,28 @@
+/**
+ * @name Peach Soda
+ * @author kaiwendev
+ * @description Rings of warm glowing heat. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: peach-soda;
+  --bg-overlay-opacity: 0.44;
+
+  --bg-top: #220d1c;
+  --bg-bottom: #0d040b;
+  --bg-glow: transparent;
+
+  --accent: #ffa07a;
+  --text: #fff3ee;
+  --muted: #d9b2ae;
+  --faint: #a98683;
+  --ink: #2b0f0c;
+
+  --surface-bg: rgba(255, 160, 122, 0.1);
+  --surface-border: rgba(255, 160, 122, 0.16);
+
+  --button-active-bg: #ffa07a;
+  --button-active-color: #2b0f0c;
+  --play-bg: #ffa07a;
+  --play-color: #2b0f0c;
+}

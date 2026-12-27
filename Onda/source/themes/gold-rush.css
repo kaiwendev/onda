@@ -1,0 +1,28 @@
+/**
+ * @name Gold Rush
+ * @author kaiwendev
+ * @description Melted gold flows over black. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: gold-rush;
+  --bg-overlay-opacity: 0.4;
+
+  --bg-top: #171002;
+  --bg-bottom: #080500;
+  --bg-glow: transparent;
+
+  --accent: #ffcf4d;
+  --text: #fff8e6;
+  --muted: #d4c194;
+  --faint: #a39168;
+  --ink: #1c1300;
+
+  --surface-bg: rgba(255, 207, 77, 0.1);
+  --surface-border: rgba(255, 207, 77, 0.16);
+
+  --button-active-bg: #ffcf4d;
+  --button-active-color: #1c1300;
+  --play-bg: #ffcf4d;
+  --play-color: #1c1300;
+}

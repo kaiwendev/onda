@@ -1,0 +1,28 @@
+/**
+ * @name Thunder
+ * @author kaiwendev
+ * @description Lightning strikes through the night. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: thunder;
+  --bg-overlay-opacity: 0.32;
+
+  --bg-top: #070a18;
+  --bg-bottom: #02030a;
+  --bg-glow: transparent;
+
+  --accent: #9db4ff;
+  --text: #f1f4ff;
+  --muted: #aab4d4;
+  --faint: #7e88a8;
+  --ink: #070b1e;
+
+  --surface-bg: rgba(157, 180, 255, 0.1);
+  --surface-border: rgba(157, 180, 255, 0.16);
+
+  --button-active-bg: #9db4ff;
+  --button-active-color: #070b1e;
+  --play-bg: #9db4ff;
+  --play-color: #070b1e;
+}

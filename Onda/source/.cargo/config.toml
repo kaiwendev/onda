@@ -1,0 +1,11 @@
+# Builds on this computer reuse what did not change: about 10 seconds after an edit instead of 75.
+[profile.release]
+incremental = true
+
+# The sound math is slow without this, and tests took two minutes. Their checks stay on.
+[profile.dev.package.onda-audio]
+opt-level = 3
+[profile.dev.package.onda-core]
+opt-level = 2
+[profile.dev.package."*"]
+opt-level = 3

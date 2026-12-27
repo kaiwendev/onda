@@ -1,0 +1,15 @@
+target/
+/dist/
+/snap/*.snap
+/parts/
+/stage/
+/prime/
+.flatpak-builder/
+/AGENTS.md
+/NOTES.md
+/UI_PROMPT.md
+/result
+/result-*
+# Notes and old pictures of this computer.
+/onda-for-ai/
+/assets/old_logo/

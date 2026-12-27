@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Onda
+GenericName=Music Player
+Comment=Independent Spotify client
+Exec=Onda
+Icon=app.onda.Onda
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=music;spotify;player;streaming;
+StartupNotify=true
+StartupWMClass=app.onda.Onda

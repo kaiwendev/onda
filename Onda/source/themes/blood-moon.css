@@ -1,0 +1,28 @@
+/**
+ * @name Blood Moon
+ * @author kaiwendev
+ * @description Thick red paint, always moving. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: blood-moon;
+  --bg-overlay-opacity: 0.42;
+
+  --bg-top: #1c0508;
+  --bg-bottom: #0a0103;
+  --bg-glow: transparent;
+
+  --accent: #ff6b6b;
+  --text: #fff0f0;
+  --muted: #d6aeb0;
+  --faint: #a88184;
+  --ink: #1f0406;
+
+  --surface-bg: rgba(255, 107, 107, 0.1);
+  --surface-border: rgba(255, 107, 107, 0.16);
+
+  --button-active-bg: #ff6b6b;
+  --button-active-color: #1f0406;
+  --play-bg: #ff6b6b;
+  --play-color: #1f0406;
+}

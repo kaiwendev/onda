@@ -1,0 +1,17 @@
+/**
+ * @name Onda Flat
+ * @author kaiwendev
+ * @description Calm, flat panels with everything close at hand. The lightest look on the graphics card.
+ * @version 1.0.0
+ * @base spotify
+ */
+:root {
+  --radius: 8px;
+  --button-radius: 24px;
+  --cover-radius: 6px;
+  --gap: 8px;
+  --library-width: 320px;
+  --row-height: 50px;
+  --cover-size: 155px;
+  --cover-space: 20px;
+}

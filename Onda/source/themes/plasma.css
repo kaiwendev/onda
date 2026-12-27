@@ -1,0 +1,28 @@
+/**
+ * @name Plasma
+ * @author kaiwendev
+ * @description Two electric waves cross in space. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: plasma;
+  --bg-overlay-opacity: 0.3;
+
+  --bg-top: #0a0718;
+  --bg-bottom: #030209;
+  --bg-glow: transparent;
+
+  --accent: #b48bff;
+  --text: #f6f2ff;
+  --muted: #b7add6;
+  --faint: #887fa8;
+  --ink: #100728;
+
+  --surface-bg: rgba(180, 139, 255, 0.1);
+  --surface-border: rgba(180, 139, 255, 0.16);
+
+  --button-active-bg: #b48bff;
+  --button-active-color: #100728;
+  --play-bg: #b48bff;
+  --play-color: #100728;
+}

@@ -1,0 +1,28 @@
+/**
+ * @name Midnight Drive
+ * @author kaiwendev
+ * @description Neon lights race past on a night road. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: midnight-drive;
+  --bg-overlay-opacity: 0.24;
+
+  --bg-top: #0a0716;
+  --bg-bottom: #04030a;
+  --bg-glow: transparent;
+
+  --accent: #ff5cb8;
+  --text: #fff3fb;
+  --muted: #c3b1d1;
+  --faint: #9282a3;
+  --ink: #14071a;
+
+  --surface-bg: rgba(255, 92, 184, 0.1);
+  --surface-border: rgba(255, 92, 184, 0.16);
+
+  --button-active-bg: #ff5cb8;
+  --button-active-color: #14071a;
+  --play-bg: #ff5cb8;
+  --play-color: #14071a;
+}

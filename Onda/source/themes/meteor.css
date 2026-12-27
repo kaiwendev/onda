@@ -1,0 +1,28 @@
+/**
+ * @name Meteor
+ * @author kaiwendev
+ * @description Streaks of light rain down without end. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: meteor;
+  --bg-overlay-opacity: 0.14;
+
+  --bg-top: #050a1a;
+  --bg-bottom: #01030a;
+  --bg-glow: transparent;
+
+  --accent: #8ab4ff;
+  --text: #eff4ff;
+  --muted: #a5b4d6;
+  --faint: #7a88aa;
+  --ink: #050c20;
+
+  --surface-bg: rgba(138, 180, 255, 0.1);
+  --surface-border: rgba(138, 180, 255, 0.16);
+
+  --button-active-bg: #8ab4ff;
+  --button-active-color: #050c20;
+  --play-bg: #8ab4ff;
+  --play-color: #050c20;
+}

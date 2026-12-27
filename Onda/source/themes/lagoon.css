@@ -1,0 +1,28 @@
+/**
+ * @name Lagoon
+ * @author kaiwendev
+ * @description Sunrays reach deep under water. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: lagoon;
+  --bg-overlay-opacity: 0.2;
+
+  --bg-top: #021a1c;
+  --bg-bottom: #010a0c;
+  --bg-glow: transparent;
+
+  --accent: #5ff0d8;
+  --text: #ebfffb;
+  --muted: #a0cac6;
+  --faint: #759d99;
+  --ink: #021c1a;
+
+  --surface-bg: rgba(95, 240, 216, 0.1);
+  --surface-border: rgba(95, 240, 216, 0.16);
+
+  --button-active-bg: #5ff0d8;
+  --button-active-color: #021c1a;
+  --play-bg: #5ff0d8;
+  --play-color: #021c1a;
+}

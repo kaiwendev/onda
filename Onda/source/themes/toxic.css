@@ -1,0 +1,28 @@
+/**
+ * @name Toxic
+ * @author kaiwendev
+ * @description Radioactive slime that never stops stirring. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: toxic;
+  --bg-overlay-opacity: 0.42;
+
+  --bg-top: #0a1504;
+  --bg-bottom: #030800;
+  --bg-glow: transparent;
+
+  --accent: #b6ff2e;
+  --text: #f3ffe2;
+  --muted: #b4cc9d;
+  --faint: #869d70;
+  --ink: #0c1a02;
+
+  --surface-bg: rgba(182, 255, 46, 0.1);
+  --surface-border: rgba(182, 255, 46, 0.16);
+
+  --button-active-bg: #b6ff2e;
+  --button-active-color: #0c1a02;
+  --play-bg: #b6ff2e;
+  --play-color: #0c1a02;
+}

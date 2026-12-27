@@ -1,0 +1,28 @@
+/**
+ * @name Frostbite
+ * @author kaiwendev
+ * @description Northern lights dance in a cold sky. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: frostbite;
+  --bg-overlay-opacity: 0.42;
+
+  --bg-top: #04131a;
+  --bg-bottom: #01070b;
+  --bg-glow: transparent;
+
+  --accent: #7df0ff;
+  --text: #effcff;
+  --muted: #a4c6d0;
+  --faint: #7899a4;
+  --ink: #02161c;
+
+  --surface-bg: rgba(125, 240, 255, 0.1);
+  --surface-border: rgba(125, 240, 255, 0.16);
+
+  --button-active-bg: #7df0ff;
+  --button-active-color: #02161c;
+  --play-bg: #7df0ff;
+  --play-color: #02161c;
+}

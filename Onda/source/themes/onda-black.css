@@ -1,0 +1,28 @@
+/**
+ * @name Onda Black
+ * @author kaiwendev
+ * @description Fly through a field of twinkling stars. Reacts to the music. Background: React Bits by David Haz.
+ * @version 1.0.0
+ */
+:root {
+  --scene: onda-black;
+  --bg-overlay-opacity: 0.18;
+
+  --bg-top: #07070c;
+  --bg-bottom: #000000;
+  --bg-glow: transparent;
+
+  --accent: #e8ecff;
+  --text: #f7f8ff;
+  --muted: #b0b4c8;
+  --faint: #83879c;
+  --ink: #07070c;
+
+  --surface-bg: rgba(232, 236, 255, 0.1);
+  --surface-border: rgba(232, 236, 255, 0.16);
+
+  --button-active-bg: #e8ecff;
+  --button-active-color: #07070c;
+  --play-bg: #e8ecff;
+  --play-color: #07070c;
+}

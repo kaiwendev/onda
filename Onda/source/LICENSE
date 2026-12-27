@@ -1,0 +1,38 @@
+Onda
+Copyright (c) 2026 kaiwen (kaiwendev). All rights reserved.
+
+Onda is built and designed by kaiwen. Everything in it — the name, the logo, the
+design, the interface and the code — belongs to kaiwen.
+
+1. You may download the official releases of Onda and use them, free of charge.
+2. Without written permission from kaiwen you may not copy, change, publish,
+   share, sell or sublicense Onda, use it in another program, or offer it as
+   your own work.
+3. You may not remove or change this notice.
+4. Onda is provided "as is", without warranty of any kind. As far as the law
+   allows, kaiwen is not liable for any damage that comes from using it.
+5. Parts of Onda come from others and stay under their own licences, listed in
+   Part 2. Where Part 2 applies, it wins over Part 1.
+
+--------------------------------------------------------------------------------
+
+PART 2: WHAT COMES FROM OTHERS
+
+- The moving backgrounds in crates/onda/src/moving are made from React Bits
+  by David Haz, under the MIT License with the Commons Clause. See
+  crates/onda/src/moving/LICENSE-REACT-BITS.md. They may be used as a part of
+  this app, and may not be sold or passed on by themselves.
+- The PlayPlay resources, and the code ported from SpotiRip-Lossless, are under
+  CC BY-NC-SA 4.0. See crates/onda-core/src/playplay/data/NOTICE.md.
+- Fonts, audio data, readings data and libraries are under their own licences.
+  See THIRD-PARTY-NOTICES.md.
+
+--------------------------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
