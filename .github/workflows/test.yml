@@ -21,7 +21,7 @@ jobs:
             name: Linux
           - os: windows-latest
             name: Windows
-          - os: macos-15-intel
+          - os: macos-15
             name: macOS
     runs-on: ${{ matrix.os }}
     env:
@@ -41,8 +41,8 @@ jobs:
         run: cargo test --locked --workspace
       - name: Build release
         run: cargo build --locked --release --workspace
-      - name: Check Apple Silicon target
+      - name: Check Intel target
         if: runner.os == 'macOS'
         run: |
-          rustup target add aarch64-apple-darwin
-          cargo check --locked --workspace --target aarch64-apple-darwin
+          rustup target add x86_64-apple-darwin
+          cargo check --locked --workspace --target x86_64-apple-darwin
