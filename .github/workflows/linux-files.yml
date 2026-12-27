@@ -1,0 +1,64 @@
+name: Linux files
+
+# Builds the Linux packages and starts each of them on a clean system. Publishes nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - linux-files
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq pkg-config libasound2-dev libssl-dev \
+            libxkbcommon-dev libwayland-dev libx11-dev libvulkan-dev \
+            libzstd-dev zlib1g-dev rpm libarchive-tools file curl
+      - run: cargo build --locked --release --workspace
+      - run: bash scripts/package-linux.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: dist/linux
+          if-no-files-found: error
+
+  try:
+    name: Try ${{ matrix.kind }} on ${{ matrix.image }}
+    needs: build
+    runs-on: ubuntu-24.04
+    container: ${{ matrix.image }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { kind: deb, image: "ubuntu:24.04" }
+          - { kind: deb, image: "debian:13" }
+          - { kind: rpm, image: "fedora:latest" }
+          - { kind: arch, image: "archlinux:latest" }
+          - { kind: appimage, image: "ubuntu:24.04" }
+          - { kind: tar, image: "ubuntu:24.04" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: linux
+          path: files
+      - run: bash scripts/try-linux-package.sh ${{ matrix.kind }} files
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shot-${{ matrix.kind }}-${{ strategy.job-index }}
+          path: shots
+
+  packages:
+    uses: ./.github/workflows/packages.yml

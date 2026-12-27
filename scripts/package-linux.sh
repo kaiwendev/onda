@@ -49,6 +49,7 @@ sed -i -E "s|<release version=\"[^\"]*\" date=\"[^\"]*\"( type=\"[^\"]*\")?|<rel
 install -m 644 "$ROOT/README.md" "$COMMON/usr/share/doc/onda/README.md"
 install -m 644 "$ROOT/LINUX.md" "$COMMON/usr/share/doc/onda/LINUX.md"
 install -m 644 "$ROOT/LICENSE" "$COMMON/usr/share/doc/onda/LICENSE"
+install -m 644 "$ROOT/THIRD-PARTY-NOTICES.md" "$COMMON/usr/share/doc/onda/THIRD-PARTY-NOTICES.md"
 if [ -f "$ROOT/crates/onda-core/src/playplay/data/NOTICE.md" ]; then
     install -m 644 "$ROOT/crates/onda-core/src/playplay/data/NOTICE.md" "$COMMON/usr/share/doc/onda/PLAYPLAY_NOTICE.md"
 fi
@@ -56,7 +57,8 @@ fi
 cat > "$COMMON/usr/share/doc/onda/copyright" <<EOF
 Onda ${VERSION}
 Copyright (c) 2026 kaiwen (kaiwendev). All rights reserved for what is new in Onda.
-Code from Onda is under the MIT License. Full text of both in /usr/share/doc/onda/LICENSE
+Code from Rustify (https://github.com/Davidonchik/rustify) is under the MIT License.
+See LICENSE and THIRD-PARTY-NOTICES.md next to this file for the full texts.
 
 Third-party notices:
 The compiled binary embeds PlayPlay clean-room resources derived from
@@ -133,7 +135,7 @@ cp "$(find "$WORK/rpmbuild/RPMS" -name '*.rpm' | head -1)" "$OUT/onda-${VERSION}
 mkdir -p "$WORK/tar/onda-${VERSION}-linux-x86_64"
 cp "$COMMON/usr/bin/Onda" "$COMMON/usr/bin/onda-cli" "$ROOT/assets/onda_logo_512.png" \
    "$COMMON/usr/share/metainfo/app.onda.Onda.metainfo.xml" \
-   "$ROOT/README.md" "$ROOT/LINUX.md" "$ROOT/LICENSE" "$COMMON/usr/share/doc/onda/copyright" \
+   "$ROOT/README.md" "$ROOT/LINUX.md" "$ROOT/LICENSE" "$ROOT/THIRD-PARTY-NOTICES.md" "$COMMON/usr/share/doc/onda/copyright" \
    "$WORK/tar/onda-${VERSION}-linux-x86_64/"
 if [ -f "$COMMON/usr/share/doc/onda/PLAYPLAY_NOTICE.md" ]; then
     cp "$COMMON/usr/share/doc/onda/PLAYPLAY_NOTICE.md" "$WORK/tar/onda-${VERSION}-linux-x86_64/"
