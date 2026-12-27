@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/art/hero.svg" width="100%" alt="Onda. Your music, in motion. The home page of the app, with waves flowing behind it.">
+  <img src="docs/art/hero.svg" width="100%" alt="Onda. Your music, your mood. The home page of the app, with waves flowing behind it.">
 </p>
 
 <p align="center">
@@ -9,8 +9,26 @@
 </p>
 
 <p align="center">
-  A native Spotify client with a liquid glass look, written in Rust.<br>
-  <sub>Early test version 0.2.0-alpha.1 · Windows 64-bit · Some things need Spotify Premium</sub>
+  A Spotify client that bends the sound to your mood.<br>
+  <sub>Native, written in Rust · Early test version 0.2.0-alpha.1 · Windows 64-bit · Some things need Spotify Premium</sub>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="docs/art/sound.svg" width="100%" alt="Bend the sound. One tap changes how any song feels: Slowed + reverb at 0.85× speed, Deep &amp; dreamy at 0.78×, Nightcore at 1.25×, 8D all around you, and Late night, warm and quiet.">
+</p>
+
+<p align="center">
+  <b>Make it yours.</b> Set the speed, reverb, room size, bass, warmth and 8D circle yourself,<br>and let each playlist or album keep its own sound.
+</p>
+
+<p align="center">
+  <img src="docs/art/moods.svg" width="100%" alt="What’s the mood? Onda builds the list from your own liked songs. Chill: slow and easy. Hype: fast, 122 BPM and up. Focus: a steady beat. Sad: slow, in a minor key.">
+</p>
+
+<p align="center">
+  <b>And lists that fill themselves:</b> forgotten favorites, most played this month,<br>newly liked, and liked but never played.
 </p>
 
 <br>
@@ -43,10 +61,8 @@
 
 | | |
 | :--- | :--- |
-| **Sound looks** | Slowed + reverb, nightcore, 8D and more. Each playlist can keep its own sound. |
 | **Sing along** | Karaoke with a quieter singer, a lyric quiz and translated lyrics. |
 | **Lyric cards** | Share your favorite lines as a picture, or as a video on Windows. |
-| **Moods** | Chill, Hype, Focus and Sad, made from your liked songs. |
 | **Quick search** | <kbd>Ctrl</kbd> + <kbd>J</kbd> finds songs, playlists, pages and actions. |
 | **Music alarm** | Wakes you with a list that slowly gets louder. |
 | **Floating lyrics** | A small box on top of your other apps, on Windows. |
