@@ -1,12 +1,13 @@
 #!/bin/bash
 # Installs one Linux package on a clean system, starts Onda on a virtual screen without an account, and
-# takes a picture. Also names libraries that Onda loads but the package does not bring. Runs as root in a
-# container, see .github/workflows/linux-files.yml.
-#   scripts/try-linux-package.sh deb|rpm|arch|appimage|tar <folder with the packages>
+# takes a picture. Also names libraries that Onda loads but the package does not bring. Changes the system,
+# so run it only on one to throw away, see .github/workflows/linux-files.yml.
+#   scripts/try-linux-package.sh deb|rpm|arch|appimage|tar|flatpak|snap <folder with the packages>
 set -euo pipefail
 kind=$1 dir=$(cd "$2" && pwd) out=${OUT:-$PWD/shots}
 mkdir -p "$out"
 export DEBIAN_FRONTEND=noninteractive
+sudo() { if [ "$(id -u)" = 0 ]; then "$@"; else command sudo "$@"; fi; }
 echo "== $(. /etc/os-release; echo "$PRETTY_NAME"), $kind"
 
 run=(Onda)
@@ -15,7 +16,6 @@ deb) apt-get update -qq; apt-get install -y -qq "$dir"/onda_*_amd64.deb >/dev/nu
 rpm) dnf install -y -q "$dir"/onda-*.rpm ;;
 arch) pacman -Syu --noconfirm >/dev/null; pacman -U --noconfirm "$dir"/onda-*.pkg.tar.zst ;;
 appimage)
-    apt-get update -qq
     chmod +x "$dir"/Onda-*.AppImage
     run=(env APPIMAGE_EXTRACT_AND_RUN=1 "$(echo "$dir"/Onda-*.AppImage)") ;;
 tar)
@@ -23,15 +23,34 @@ tar)
     tar -xzf "$dir"/onda-*-linux-x86_64.tar.gz -C /opt
     /opt/onda-*/install.sh
     run=("$HOME/.local/bin/Onda") ;;
+flatpak)
+    sudo apt-get update -qq; sudo apt-get install -y -qq flatpak dbus-x11 >/dev/null
+    flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+    flatpak install --user -y --noninteractive "$dir"/*.flatpak
+    run=(dbus-run-session flatpak run app.onda.Onda) ;;
+snap)
+    sudo apt-get update -qq
+    sudo snap install --dangerous "$dir"/*.snap
+    snap connections onda
+    run=(snap run onda) ;;
 esac
-ldconfig; ldconfig -p | awk '{print $1}' | sort -u > /tmp/before
+sudo ldconfig; /sbin/ldconfig -p | awk '{print $1}' | sort -u > /tmp/before
 
 # These two bring no dependencies of their own: a desktop has the libraries.
-if [ "$kind" = appimage ] || [ "$kind" = tar ]; then
-    apt-get install -y -qq libasound2t64 libssl3t64 libxkbcommon0 libwayland-client0 libvulkan1 >/dev/null
+if [ "$kind" = tar ]; then
+    apt-get install -y -qq libssl3t64 libxcursor1 libxi6 libxkbcommon-x11-0 >/dev/null
+fi
+if [ "$kind" = tar ] || [ "$kind" = appimage ]; then
+    if command -v apt-get >/dev/null; then
+        apt-get update -qq; apt-get install -y -qq libasound2t64 libxkbcommon0 libwayland-client0 libvulkan1 >/dev/null
+    elif command -v dnf >/dev/null; then
+        dnf install -y -q alsa-lib libxkbcommon libwayland-client vulkan-loader
+    else
+        pacman -Syu --noconfirm --needed alsa-lib libxkbcommon wayland vulkan-icd-loader >/dev/null
+    fi
 fi
 if command -v apt-get >/dev/null; then
-    apt-get install -y -qq xvfb xdotool imagemagick mesa-vulkan-drivers procps fonts-noto-core >/dev/null
+    sudo apt-get install -y -qq xvfb xdotool imagemagick mesa-vulkan-drivers procps fonts-noto-core >/dev/null
 elif command -v dnf >/dev/null; then
     dnf install -y -q xorg-x11-server-Xvfb xdotool ImageMagick mesa-vulkan-drivers procps-ng
 else
@@ -58,7 +77,7 @@ colors=$(identify -format %k "$out/$kind.png")
 echo "window $(xdotool getwindowgeometry "$window" | tr '\n' ' ') colors $colors"
 
 pid=$(pgrep -x Onda | head -1)
-if [ "$kind" != appimage ] && [ "$kind" != tar ]; then
+if [[ $kind = deb || $kind = rpm || $kind = arch ]]; then
     echo "loaded, but not brought by the package:"
     awk '$6 ~ /\.so/ {print $6}' /proc/"$pid"/maps | sort -u | while read -r f; do
         n=$(basename "$f"); grep -qF "${n%%.so*}.so" /tmp/before || echo "  $f"

@@ -21,7 +21,7 @@ Prebuilt packages are published to GitHub Releases by
 `.github/workflows/release.yml`. You can also build them locally:
 
 ```sh
-sudo apt install rpm libarchive-tools file curl zstd
+sudo apt install rpm libarchive-tools file curl zstd patchelf libxcursor1 libxi6 libxkbcommon-x11-0
 bash scripts/package-linux.sh
 # outputs in dist/linux: .deb, .rpm, Arch .pkg.tar.zst, AppImage, .tar.gz,
 # raw binary for the in-app updater, and SHA256SUMS.txt

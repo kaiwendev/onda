@@ -74,8 +74,12 @@ parts:
       - libasound2t64
       - libssl3t64
       - libxkbcommon0
+      - libxkbcommon-x11-0
       - libwayland-client0
       - libx11-6
+      - libx11-xcb1
+      - libxcursor1
+      - libxi6
       - libvulkan1
       - libzstd1
       - zlib1g

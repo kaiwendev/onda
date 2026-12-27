@@ -23,7 +23,8 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq pkg-config libasound2-dev libssl-dev \
             libxkbcommon-dev libwayland-dev libx11-dev libvulkan-dev \
-            libzstd-dev zlib1g-dev rpm libarchive-tools file curl
+            libzstd-dev zlib1g-dev rpm libarchive-tools file curl patchelf \
+            libxcursor1 libxi6 libxkbcommon-x11-0
       - run: cargo build --locked --release --workspace
       - run: bash scripts/package-linux.sh
       - uses: actions/upload-artifact@v4
@@ -46,6 +47,8 @@ jobs:
           - { kind: rpm, image: "fedora:latest" }
           - { kind: arch, image: "archlinux:latest" }
           - { kind: appimage, image: "ubuntu:24.04" }
+          - { kind: appimage, image: "fedora:latest" }
+          - { kind: appimage, image: "archlinux:latest" }
           - { kind: tar, image: "ubuntu:24.04" }
     steps:
       - uses: actions/checkout@v4
@@ -62,3 +65,25 @@ jobs:
 
   packages:
     uses: ./.github/workflows/packages.yml
+
+  # These two need a whole system, not a container.
+  try-store:
+    name: Try ${{ matrix.kind }}
+    needs: packages
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [flatpak, snap]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.kind }}
+          path: files
+      - run: bash scripts/try-linux-package.sh ${{ matrix.kind }} files
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shot-${{ matrix.kind }}
+          path: shots
