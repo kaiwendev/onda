@@ -33,11 +33,11 @@
 <br>
 
 <p align="center">
-  <a href="docs/video/trailer.mp4"><img src="docs/video/trailer.webp" width="100%" alt="The Onda trailer. The logo opens into the app, a song is slowed down, sped up and moved around you, and the themes and moods go by."></a>
+  <a href="https://github.com/kaiwendev/onda/raw/main/docs/video/trailer.mp4"><img src="docs/video/trailer.webp" width="100%" alt="The Onda trailer. The logo opens into the app, a song is slowed down, sped up and moved around you, and the themes and moods go by."></a>
 </p>
 
 <p align="center">
-  <a href="docs/video/trailer.mp4"><b>▶ Watch the trailer with sound</b></a> &nbsp;·&nbsp; 40 seconds
+  <a href="https://github.com/kaiwendev/onda/raw/main/docs/video/trailer.mp4"><b>▶ Get the trailer with sound</b></a> &nbsp;·&nbsp; 40 seconds, 10 MB
 </p>
 
 <br>
