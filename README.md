@@ -15,7 +15,8 @@
 <p align="center">
   <img src="docs/art/badge-version.svg" alt="version: 0.2.0-alpha.1">
   <img src="docs/art/badge-windows.svg" alt="Windows: ready">
-  <img src="docs/art/badge-others.svg" alt="macOS &amp; Linux: coming">
+  <img src="docs/art/badge-linux.svg" alt="Linux: tests pass">
+  <img src="docs/art/badge-macos.svg" alt="macOS: coming">
   <img src="docs/art/badge-rust.svg" alt="made with: Rust">
   <img src="docs/art/badge-languages.svg" alt="languages: 7">
 </p>
@@ -97,8 +98,8 @@
       <br>
       <img src="docs/downloads/linux.svg" width="60" alt=""><br>
       <b>Linux</b><br>
-      <sub>x86_64</sub><br><br>
-      <b>Coming</b><br><br>
+      <sub>x86_64 · tests pass on Ubuntu 24.04</sub><br><br>
+      <b>Download coming</b><br><br>
       <a href="LINUX.md#building-from-source">Build it yourself</a>
     </td>
   </tr>
