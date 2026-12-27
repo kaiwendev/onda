@@ -79,7 +79,7 @@ Priority: optional
 Architecture: amd64
 Maintainer: Onda <onda@localhost>
 Installed-Size: ${SIZE}
-Depends: libc6 (>= ${GLIBC_MIN}), libasound2t64, libssl3t64, libgcc-s1, libzstd1, zlib1g, libxkbcommon0, libxkbcommon-x11-0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libwayland-client0, libvulkan1
+Depends: libc6 (>= ${GLIBC_MIN}), libasound2t64, libssl3t64, libgcc-s1, libzstd1, zlib1g, libxkbcommon0, libxkbcommon-x11-0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libwayland-client0, libvulkan1, fonts-dejavu-core | fonts-noto-core | fonts-liberation
 Recommends: xdg-utils, zenity | kdialog, mesa-vulkan-drivers
 Description: Independent Spotify client with Liquid Glass UI
  Onda is a native Spotify client built in Rust with its own playback engine.
@@ -101,7 +101,7 @@ Summary: Independent Spotify client with Liquid Glass UI
 License: LicenseRef-Onda AND MIT AND CC-BY-NC-SA-4.0
 BuildArch: x86_64
 Source0: onda-${VERSION}.tar.gz
-Requires: glibc >= ${GLIBC_MIN}, alsa-lib, libgcc, libxkbcommon, libxkbcommon-x11, libX11, libX11-xcb, libXcursor, libXi, libwayland-client, vulkan-loader
+Requires: glibc >= ${GLIBC_MIN}, alsa-lib, libgcc, libxkbcommon, libxkbcommon-x11, libX11, libX11-xcb, libXcursor, libXi, libwayland-client, vulkan-loader, font(:lang=en)
 %description
 Onda is a native Spotify client built in Rust with its own playback engine.
 It supports browsing, search, library, playlists, queue/autoplay, lyrics,
@@ -188,13 +188,15 @@ printf '#!/bin/sh\nset -e\nHERE="$(dirname "$(readlink -f "$0")")"\nexec "$HERE/
 chmod 755 "$APPDIR/AppRun"
 # What some systems lack or have in another version, such as OpenSSL 4. Found through the path in the
 # binary and not LD_LIBRARY_PATH, which the browser and other programs Onda opens would get too.
+# The two of libxkbcommon crash when they are not from the same version, so both are here.
 mkdir -p "$APPDIR/usr/lib"
 for lib in libssl.so.3 libcrypto.so.3 libXcursor.so.1 libXfixes.so.3 libXrender.so.1 libXi.so.6 libXext.so.6 \
-           libxkbcommon-x11.so.0 libxcb-xkb.so.1; do
+           libxkbcommon.so.0 libxkbcommon-x11.so.0 libxcb-xkb.so.1; do
     cp -L "/usr/lib/x86_64-linux-gnu/$lib" "$APPDIR/usr/lib/$lib"
     patchelf --set-rpath '$ORIGIN' "$APPDIR/usr/lib/$lib"
 done
-# Onda also looks for this one without a version.
+# Onda also looks for these without a version.
+ln -s libxkbcommon.so.0 "$APPDIR/usr/lib/libxkbcommon.so"
 ln -s libxkbcommon-x11.so.0 "$APPDIR/usr/lib/libxkbcommon-x11.so"
 patchelf --set-rpath '$ORIGIN/../lib' "$APPDIR/usr/bin/Onda" "$APPDIR/usr/bin/onda-cli"
 TOOLS="${TOOLS:-$ROOT/dist/.cache-tools}"
@@ -243,6 +245,7 @@ depend = libxcursor
 depend = libxi
 depend = wayland
 depend = vulkan-icd-loader
+depend = ttf-font
 optdepend = xdg-utils: open links in browser
 optdepend = zenity: folder picker
 optdepend = kdialog: folder picker

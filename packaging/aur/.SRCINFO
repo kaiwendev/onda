@@ -19,6 +19,7 @@ pkgbase = onda
 	depends = libxkbcommon
 	depends = libxkbcommon-x11
 	depends = openssl
+	depends = ttf-font
 	depends = vulkan-icd-loader
 	depends = wayland
 	depends = zlib

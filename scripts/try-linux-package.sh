@@ -42,15 +42,15 @@ if [ "$kind" = tar ]; then
 fi
 if [ "$kind" = tar ] || [ "$kind" = appimage ]; then
     if command -v apt-get >/dev/null; then
-        apt-get update -qq; apt-get install -y -qq libasound2t64 libxkbcommon0 libwayland-client0 libvulkan1 >/dev/null
+        apt-get update -qq; apt-get install -y -qq libasound2t64 libxkbcommon0 libwayland-client0 libvulkan1 fonts-dejavu-core >/dev/null
     elif command -v dnf >/dev/null; then
-        dnf install -y -q alsa-lib libxkbcommon libwayland-client vulkan-loader
+        dnf install -y -q alsa-lib libxkbcommon libwayland-client vulkan-loader dejavu-sans-fonts
     else
-        pacman -Syu --noconfirm --needed alsa-lib libxkbcommon wayland vulkan-icd-loader >/dev/null
+        pacman -Syu --noconfirm --needed alsa-lib libxkbcommon wayland vulkan-icd-loader ttf-dejavu >/dev/null
     fi
 fi
 if command -v apt-get >/dev/null; then
-    sudo apt-get install -y -qq xvfb xdotool imagemagick mesa-vulkan-drivers procps fonts-noto-core >/dev/null
+    sudo apt-get install -y -qq xvfb xdotool imagemagick mesa-vulkan-drivers procps >/dev/null
 elif command -v dnf >/dev/null; then
     dnf install -y -q xorg-x11-server-Xvfb xdotool ImageMagick mesa-vulkan-drivers procps-ng
 else
@@ -71,7 +71,7 @@ for _ in $(seq 30); do
 done
 sleep 12
 tail -30 "$out/$kind.log"
-if [ -z "$window" ] || ! kill -0 $app 2>/dev/null; then echo "FAILED: no window, or Onda closed"; exit 1; fi
+if [ -z "$window" ] || ! kill -0 $app 2>/dev/null; then kill $app 2>/dev/null || true; wait $app && code=0 || code=$?; echo "FAILED: no window, or Onda closed with $code"; exit 1; fi
 import -window root "$out/$kind.png"
 colors=$(identify -format %k "$out/$kind.png")
 echo "window $(xdotool getwindowgeometry "$window" | tr '\n' ' ') colors $colors"
