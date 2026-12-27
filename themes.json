@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "themes": [
+  {
+   "id": "blood-moon",
+   "css": "/**\n * @name Blood Moon\n * @author kaiwendev\n * @description Thick red paint, always moving. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: blood-moon;\n  --bg-overlay-opacity: 0.42;\n\n  --bg-top: #1c0508;\n  --bg-bottom: #0a0103;\n  --bg-glow: transparent;\n\n  --accent: #ff6b6b;\n  --text: #fff0f0;\n  --muted: #d6aeb0;\n  --faint: #a88184;\n  --ink: #1f0406;\n\n  --surface-bg: rgba(255, 107, 107, 0.1);\n  --surface-border: rgba(255, 107, 107, 0.16);\n\n  --button-active-bg: #ff6b6b;\n  --button-active-color: #1f0406;\n  --play-bg: #ff6b6b;\n  --play-color: #1f0406;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "frostbite",
+   "css": "/**\n * @name Frostbite\n * @author kaiwendev\n * @description Northern lights dance in a cold sky. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: frostbite;\n  --bg-overlay-opacity: 0.42;\n\n  --bg-top: #04131a;\n  --bg-bottom: #01070b;\n  --bg-glow: transparent;\n\n  --accent: #7df0ff;\n  --text: #effcff;\n  --muted: #a4c6d0;\n  --faint: #7899a4;\n  --ink: #02161c;\n\n  --surface-bg: rgba(125, 240, 255, 0.1);\n  --surface-border: rgba(125, 240, 255, 0.16);\n\n  --button-active-bg: #7df0ff;\n  --button-active-color: #02161c;\n  --play-bg: #7df0ff;\n  --play-color: #02161c;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "gold-rush",
+   "css": "/**\n * @name Gold Rush\n * @author kaiwendev\n * @description Melted gold flows over black. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: gold-rush;\n  --bg-overlay-opacity: 0.4;\n\n  --bg-top: #171002;\n  --bg-bottom: #080500;\n  --bg-glow: transparent;\n\n  --accent: #ffcf4d;\n  --text: #fff8e6;\n  --muted: #d4c194;\n  --faint: #a39168;\n  --ink: #1c1300;\n\n  --surface-bg: rgba(255, 207, 77, 0.1);\n  --surface-border: rgba(255, 207, 77, 0.16);\n\n  --button-active-bg: #ffcf4d;\n  --button-active-color: #1c1300;\n  --play-bg: #ffcf4d;\n  --play-color: #1c1300;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "lagoon",
+   "css": "/**\n * @name Lagoon\n * @author kaiwendev\n * @description Sunrays reach deep under water. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: lagoon;\n  --bg-overlay-opacity: 0.2;\n\n  --bg-top: #021a1c;\n  --bg-bottom: #010a0c;\n  --bg-glow: transparent;\n\n  --accent: #5ff0d8;\n  --text: #ebfffb;\n  --muted: #a0cac6;\n  --faint: #759d99;\n  --ink: #021c1a;\n\n  --surface-bg: rgba(95, 240, 216, 0.1);\n  --surface-border: rgba(95, 240, 216, 0.16);\n\n  --button-active-bg: #5ff0d8;\n  --button-active-color: #021c1a;\n  --play-bg: #5ff0d8;\n  --play-color: #021c1a;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "matcha",
+   "css": "/**\n * @name Matcha\n * @author kaiwendev\n * @description Soft green silk in slow motion. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: matcha;\n  --bg-overlay-opacity: 0.42;\n\n  --bg-top: #0b1405;\n  --bg-bottom: #040902;\n  --bg-glow: transparent;\n\n  --accent: #b2e082;\n  --text: #f5ffea;\n  --muted: #b7caa2;\n  --faint: #88997a;\n  --ink: #0f1b06;\n\n  --surface-bg: rgba(178, 224, 130, 0.1);\n  --surface-border: rgba(178, 224, 130, 0.16);\n\n  --button-active-bg: #b2e082;\n  --button-active-color: #0f1b06;\n  --play-bg: #b2e082;\n  --play-color: #0f1b06;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "meteor",
+   "css": "/**\n * @name Meteor\n * @author kaiwendev\n * @description Streaks of light rain down without end. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: meteor;\n  --bg-overlay-opacity: 0.14;\n\n  --bg-top: #050a1a;\n  --bg-bottom: #01030a;\n  --bg-glow: transparent;\n\n  --accent: #8ab4ff;\n  --text: #eff4ff;\n  --muted: #a5b4d6;\n  --faint: #7a88aa;\n  --ink: #050c20;\n\n  --surface-bg: rgba(138, 180, 255, 0.1);\n  --surface-border: rgba(138, 180, 255, 0.16);\n\n  --button-active-bg: #8ab4ff;\n  --button-active-color: #050c20;\n  --play-bg: #8ab4ff;\n  --play-color: #050c20;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "midnight-drive",
+   "css": "/**\n * @name Midnight Drive\n * @author kaiwendev\n * @description Neon lights race past on a night road. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: midnight-drive;\n  --bg-overlay-opacity: 0.24;\n\n  --bg-top: #0a0716;\n  --bg-bottom: #04030a;\n  --bg-glow: transparent;\n\n  --accent: #ff5cb8;\n  --text: #fff3fb;\n  --muted: #c3b1d1;\n  --faint: #9282a3;\n  --ink: #14071a;\n\n  --surface-bg: rgba(255, 92, 184, 0.1);\n  --surface-border: rgba(255, 92, 184, 0.16);\n\n  --button-active-bg: #ff5cb8;\n  --button-active-color: #14071a;\n  --play-bg: #ff5cb8;\n  --play-color: #14071a;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "moonlight",
+   "css": "/**\n * @name Moonlight\n * @author kaiwendev\n * @description Silver beams turn slowly in the dark. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: moonlight;\n  --bg-overlay-opacity: 0.36;\n\n  --bg-top: #0c0d14;\n  --bg-bottom: #040408;\n  --bg-glow: transparent;\n\n  --accent: #d5d9f0;\n  --text: #f8f9ff;\n  --muted: #b3b7c9;\n  --faint: #868a9d;\n  --ink: #0b0c14;\n\n  --surface-bg: rgba(213, 217, 240, 0.1);\n  --surface-border: rgba(213, 217, 240, 0.16);\n\n  --button-active-bg: #d5d9f0;\n  --button-active-color: #0b0c14;\n  --play-bg: #d5d9f0;\n  --play-color: #0b0c14;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "onda-black",
+   "css": "/**\n * @name Onda Black\n * @author kaiwendev\n * @description Fly through a field of twinkling stars. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: onda-black;\n  --bg-overlay-opacity: 0.18;\n\n  --bg-top: #07070c;\n  --bg-bottom: #000000;\n  --bg-glow: transparent;\n\n  --accent: #e8ecff;\n  --text: #f7f8ff;\n  --muted: #b0b4c8;\n  --faint: #83879c;\n  --ink: #07070c;\n\n  --surface-bg: rgba(232, 236, 255, 0.1);\n  --surface-border: rgba(232, 236, 255, 0.16);\n\n  --button-active-bg: #e8ecff;\n  --button-active-color: #07070c;\n  --play-bg: #e8ecff;\n  --play-color: #07070c;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "spotify",
+   "css": "/**\n * @name Onda Flat\n * @author kaiwendev\n * @description Calm, flat panels with everything close at hand. The lightest look on the graphics card.\n * @version 1.0.0\n * @base spotify\n */\n:root {\n  --radius: 8px;\n  --button-radius: 24px;\n  --cover-radius: 6px;\n  --gap: 8px;\n  --library-width: 320px;\n  --row-height: 50px;\n  --cover-size: 155px;\n  --cover-space: 20px;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27",
+   "pictures": [
+    "pictures/spotify/1.jpg?057a7269",
+    "pictures/spotify/2.jpg?9e64e1e8",
+    "pictures/spotify/3.jpg?f49444b6",
+    "pictures/spotify/4.jpg?ef459b31"
+   ]
+  },
+  {
+   "id": "liquid-glass",
+   "css": "/**\n * @name Onda Glass\n * @author kaiwendev\n * @description Clear glass that floats over the background, bends the light at its edges and picks up its colors.\n * @version 1.0.0\n * @base glass\n */\n:root {\n  --radius: 26px;\n  --button-radius: 24px;\n  --cover-radius: 8px;\n  --gap: 12px;\n  --library-width: 304px;\n  --row-height: 48px;\n  --cover-size: 155px;\n  --cover-space: 18px;\n\n  --blur: 28px;\n  --glass-tint: 0.22;\n  --refraction: 1;\n  --edge-light: 1;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27",
+   "pictures": [
+    "pictures/liquid-glass/1.jpg?700b930b",
+    "pictures/liquid-glass/2.jpg?fd86e9e6",
+    "pictures/liquid-glass/3.jpg?f94273b2",
+    "pictures/liquid-glass/4.jpg?60406d58"
+   ]
+  },
+  {
+   "id": "peach-soda",
+   "css": "/**\n * @name Peach Soda\n * @author kaiwendev\n * @description Rings of warm glowing heat. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: peach-soda;\n  --bg-overlay-opacity: 0.44;\n\n  --bg-top: #220d1c;\n  --bg-bottom: #0d040b;\n  --bg-glow: transparent;\n\n  --accent: #ffa07a;\n  --text: #fff3ee;\n  --muted: #d9b2ae;\n  --faint: #a98683;\n  --ink: #2b0f0c;\n\n  --surface-bg: rgba(255, 160, 122, 0.1);\n  --surface-border: rgba(255, 160, 122, 0.16);\n\n  --button-active-bg: #ffa07a;\n  --button-active-color: #2b0f0c;\n  --play-bg: #ffa07a;\n  --play-color: #2b0f0c;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "pearl",
+   "css": "/**\n * @name Pearl\n * @author kaiwendev\n * @description The colors of mother of pearl, always shifting. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: pearl;\n  --bg-overlay-opacity: 0.5;\n\n  --bg-top: #1c1626;\n  --bg-bottom: #0c0912;\n  --bg-glow: transparent;\n\n  --accent: #ffb8ec;\n  --text: #fff7fd;\n  --muted: #d3c3da;\n  --faint: #a294ab;\n  --ink: #231427;\n\n  --surface-bg: rgba(255, 184, 236, 0.1);\n  --surface-border: rgba(255, 184, 236, 0.16);\n\n  --button-active-bg: #ffb8ec;\n  --button-active-color: #231427;\n  --play-bg: #ffb8ec;\n  --play-color: #231427;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "plasma",
+   "css": "/**\n * @name Plasma\n * @author kaiwendev\n * @description Two electric waves cross in space. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: plasma;\n  --bg-overlay-opacity: 0.3;\n\n  --bg-top: #0a0718;\n  --bg-bottom: #030209;\n  --bg-glow: transparent;\n\n  --accent: #b48bff;\n  --text: #f6f2ff;\n  --muted: #b7add6;\n  --faint: #887fa8;\n  --ink: #100728;\n\n  --surface-bg: rgba(180, 139, 255, 0.1);\n  --surface-border: rgba(180, 139, 255, 0.16);\n\n  --button-active-bg: #b48bff;\n  --button-active-color: #100728;\n  --play-bg: #b48bff;\n  --play-color: #100728;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "portal",
+   "css": "/**\n * @name Portal\n * @author kaiwendev\n * @description A pillar of light opens in the dark. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: portal;\n  --bg-overlay-opacity: 0.28;\n\n  --bg-top: #120819;\n  --bg-bottom: #050208;\n  --bg-glow: transparent;\n\n  --accent: #e59bff;\n  --text: #fcf3ff;\n  --muted: #c8b0d3;\n  --faint: #9983a4;\n  --ink: #1c0626;\n\n  --surface-bg: rgba(229, 155, 255, 0.1);\n  --surface-border: rgba(229, 155, 255, 0.16);\n\n  --button-active-bg: #e59bff;\n  --button-active-color: #1c0626;\n  --play-bg: #e59bff;\n  --play-color: #1c0626;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "thunder",
+   "css": "/**\n * @name Thunder\n * @author kaiwendev\n * @description Lightning strikes through the night. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: thunder;\n  --bg-overlay-opacity: 0.32;\n\n  --bg-top: #070a18;\n  --bg-bottom: #02030a;\n  --bg-glow: transparent;\n\n  --accent: #9db4ff;\n  --text: #f1f4ff;\n  --muted: #aab4d4;\n  --faint: #7e88a8;\n  --ink: #070b1e;\n\n  --surface-bg: rgba(157, 180, 255, 0.1);\n  --surface-border: rgba(157, 180, 255, 0.16);\n\n  --button-active-bg: #9db4ff;\n  --button-active-color: #070b1e;\n  --play-bg: #9db4ff;\n  --play-color: #070b1e;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "toxic",
+   "css": "/**\n * @name Toxic\n * @author kaiwendev\n * @description Radioactive slime that never stops stirring. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: toxic;\n  --bg-overlay-opacity: 0.42;\n\n  --bg-top: #0a1504;\n  --bg-bottom: #030800;\n  --bg-glow: transparent;\n\n  --accent: #b6ff2e;\n  --text: #f3ffe2;\n  --muted: #b4cc9d;\n  --faint: #869d70;\n  --ink: #0c1a02;\n\n  --surface-bg: rgba(182, 255, 46, 0.1);\n  --surface-border: rgba(182, 255, 46, 0.16);\n\n  --button-active-bg: #b6ff2e;\n  --button-active-color: #0c1a02;\n  --play-bg: #b6ff2e;\n  --play-color: #0c1a02;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  },
+  {
+   "id": "ultraviolet",
+   "css": "/**\n * @name Ultraviolet\n * @author kaiwendev\n * @description Violet light bursts out of the dark. Reacts to the music. Background: React Bits by David Haz.\n * @version 1.0.0\n */\n:root {\n  --scene: ultraviolet;\n  --bg-overlay-opacity: 0.36;\n\n  --bg-top: #110722;\n  --bg-bottom: #06020f;\n  --bg-glow: transparent;\n\n  --accent: #b98aff;\n  --text: #f8f2ff;\n  --muted: #bfadd8;\n  --faint: #907eab;\n  --ink: #14062b;\n\n  --surface-bg: rgba(185, 138, 255, 0.1);\n  --surface-border: rgba(185, 138, 255, 0.16);\n\n  --button-active-bg: #b98aff;\n  --button-active-color: #14062b;\n  --play-bg: #b98aff;\n  --play-color: #14062b;\n}\n",
+   "avatar": "https://avatars.githubusercontent.com/u/373994986?v=4&s=96",
+   "created": "2026-12-27",
+   "changed": "2026-12-27"
+  }
+ ]
+}
