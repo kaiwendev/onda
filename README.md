@@ -26,13 +26,15 @@ There are no downloads for [Linux](LINUX.md) or [macOS](MACOS.md) yet. Their gui
 
 | | |
 | :---: | :---: |
-| ![Lyrics in the Vine style, with the Customize panel](docs/screenshots/onda-lyrics.png) | ![Home, with the sound looks open](docs/screenshots/onda-home.png) |
-| **Lyrics that move**<br>Pick a style, then change the font, color and movement | **Sound looks**<br>Slowed + reverb, nightcore, 8D and more |
-| ![Making a lyric card](docs/screenshots/onda-lyric-card.png) | ![Choosing a live wallpaper](docs/screenshots/onda-wallpapers.png) |
-| **Lyric cards**<br>Share your favorite lines as a picture | **Live wallpapers**<br>From Wallpaper Engine, on Windows |
+| ![Lyrics in the Vine style, with the Customize panel](docs/screenshots/lyrics-customize.jpg) | ![Home with a live wallpaper](docs/screenshots/wallpaper-home.jpg) |
+| **Lyrics that move**<br>Pick a style, then change the font, color and movement | **Live wallpapers**<br>From Wallpaper Engine, on Windows |
+| ![The big player](docs/screenshots/player.jpg) | ![The page of an artist](docs/screenshots/artist.jpg) |
+| **The big player**<br>The cover and the controls, and nothing else | **Artists**<br>Popular songs and albums in one place |
+| ![Your listening](docs/screenshots/stats.jpg) | ![Liked Songs](docs/screenshots/liked-songs.jpg) |
+| **Your listening**<br>Top songs, top artists and when you listen | **Liked Songs**<br>Sort them, download them or mix them |
 
-<sub>The songs and artists in these pictures are made up.</sub>
-
+- **Sound looks:** slowed + reverb, nightcore, 8D and more.
+- **Lyric cards:** share your favorite lines as a picture.
 - **Sing along:** karaoke with a quieter singer, a lyric quiz, and translated lyrics.
 - **Your listening:** top songs, top artists and a story of your week, month or year, counted only on your computer.
 - **Moods and smart lists:** Chill, Hype, Focus and Sad from your liked songs, and lists that fill themselves.
