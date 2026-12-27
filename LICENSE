@@ -18,6 +18,9 @@ design, the interface and the code — belongs to kaiwen.
 
 PART 2: WHAT COMES FROM OTHERS
 
+- Onda started from Rustify (https://github.com/Davidonchik/rustify),
+  Copyright (c) 2026 Rustify contributors, under the MIT License. See
+  THIRD-PARTY-NOTICES.md.
 - The moving backgrounds in crates/onda/src/moving are made from React Bits
   by David Haz, under the MIT License with the Commons Clause. See
   crates/onda/src/moving/LICENSE-REACT-BITS.md. They may be used as a part of

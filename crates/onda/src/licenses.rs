@@ -1,8 +1,9 @@
 //! The licences of Onda and of what it is made with. They come with every copy of the program.
 use std::io;
 
-const TEXTS: [(&str, &str); 6] = [
+const TEXTS: [(&str, &str); 7] = [
     ("Onda", include_str!("../../../LICENSE")),
+    ("Made by others, with Rustify", include_str!("../../../THIRD-PARTY-NOTICES.md")),
     ("Playback resources", include_str!("../../onda-core/src/playplay/data/NOTICE.md")),
     ("Reverb and 8D", include_str!("../../onda-audio/NOTICE.md")),
     ("Readings of lyrics", include_str!("../../onda-core/src/readings/data/NOTICE.md")),
