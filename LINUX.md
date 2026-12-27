@@ -1,10 +1,10 @@
 # Onda for Linux
 
-> Onda builds and passes its automated tests on Ubuntu 24.04, so you can [build it from source](#building-from-source).
-> It has not been tried by hand on a Linux desktop yet, and there are no downloads or packages. The parts of this guide about them are for later.
+> This is an early test version. The packages install and open on clean Ubuntu 24.04, Debian 13, Fedora 45 and Arch systems.
+> Sound, signing in and real graphics cards have not been tried by hand yet. Onda is not in the AUR, Flathub or the Snap Store.
 
-Once there is a release, download a package for x86_64 from [Releases](https://github.com/kaiwendev/onda/releases/latest).
-See the [installation commands](https://github.com/kaiwendev/onda#download) for Debian, Fedora, Arch, and AppImage.
+Download a package for x86_64 from the [test release](https://github.com/kaiwendev/onda/releases/tag/v0.2.0-alpha.1).
+See the [installation commands](https://github.com/kaiwendev/onda#installing-on-linux) for Debian, Fedora, Arch, and AppImage.
 
 ## Building from source
 

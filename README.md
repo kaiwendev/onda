@@ -15,7 +15,7 @@
 <p align="center">
   <img src="docs/art/badge-version.svg" alt="version: 0.2.0-alpha.1">
   <img src="docs/art/badge-windows.svg" alt="Windows: ready">
-  <img src="docs/art/badge-linux.svg" alt="Linux: tests pass">
+  <img src="docs/art/badge-linux.svg" alt="Linux: early test">
   <img src="docs/art/badge-macos.svg" alt="macOS: coming">
   <img src="docs/art/badge-rust.svg" alt="made with: Rust">
   <img src="docs/art/badge-languages.svg" alt="languages: 7">
@@ -98,9 +98,12 @@
       <br>
       <img src="docs/downloads/linux.svg" width="60" alt=""><br>
       <b>Linux</b><br>
-      <sub>x86_64 · tests pass on Ubuntu 24.04</sub><br><br>
-      <b>Download coming</b><br><br>
-      <a href="LINUX.md#building-from-source">Build it yourself</a>
+      <sub>64-bit · early test version</sub><br><br>
+      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda_0.2.0-alpha.1_amd64.deb"><b>Ubuntu / Debian</b> · DEB</a><br>
+      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda-0.2.0-alpha.1-1.x86_64.rpm"><b>Fedora</b> · RPM</a><br>
+      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda-0.2.0-alpha.1-1-x86_64.pkg.tar.zst"><b>Arch / Manjaro</b> · PKG</a><br>
+      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-x86_64.AppImage"><b>Others</b> · AppImage</a><br><br>
+      <a href="#installing-on-linux">How to install</a>
     </td>
   </tr>
 </table>
@@ -112,6 +115,19 @@
 3. To keep it, choose **Settings → Install setup version**. That adds it to your Start menu. You remove it like any other app, in the Windows settings.
 
 This is an early test version, so expect rough edges.
+
+### Installing on Linux
+
+Download the file for your system, open a terminal in that folder, and run its line:
+
+| Your system | Command |
+| :--- | :--- |
+| Ubuntu 24.04+, Debian 13+ | `sudo apt install ./onda_0.2.0-alpha.1_amd64.deb` |
+| Fedora | `sudo dnf install ./onda-0.2.0-alpha.1-1.x86_64.rpm` |
+| Arch, Manjaro | `sudo pacman -U ./onda-0.2.0-alpha.1-1-x86_64.pkg.tar.zst` |
+| Others | `chmod +x Onda-0.2.0-alpha.1-x86_64.AppImage && ./Onda-0.2.0-alpha.1-x86_64.AppImage` |
+
+Onda opens on Ubuntu, Debian, Fedora and Arch. Sound and signing in have not been tried on Linux yet, so please [say how it goes](https://github.com/kaiwendev/onda/issues). [All Linux files](https://github.com/kaiwendev/onda/releases/tag/v0.2.0-alpha.1), with a Flatpak, a Snap and checksums, are in the release.
 
 ## Features
 
