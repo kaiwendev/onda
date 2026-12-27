@@ -33,6 +33,16 @@
 <br>
 
 <p align="center">
+  <a href="docs/video/trailer.mp4"><img src="docs/video/trailer.webp" width="100%" alt="The Onda trailer. The logo opens into the app, a song is slowed down, sped up and moved around you, and the themes and moods go by."></a>
+</p>
+
+<p align="center">
+  <a href="docs/video/trailer.mp4"><b>▶ Watch the trailer with sound</b></a> &nbsp;·&nbsp; 40 seconds
+</p>
+
+<br>
+
+<p align="center">
   <img src="docs/art/sound.svg" width="100%" alt="Bend the sound. One tap changes how any song feels: Slowed + reverb at 0.85× speed, Deep &amp; dreamy at 0.78×, Nightcore at 1.25×, 8D all around you, and Late night, warm and quiet.">
 </p>
 
