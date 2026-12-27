@@ -1,57 +1,69 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Onda: your Spotify, in liquid glass. Native, and written in Rust.">
+  <img src="docs/art/hero.svg" width="100%" alt="Onda. Your music, in motion. The home page of the app, with waves flowing behind it.">
 </p>
 
 <p align="center">
-  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
-  <a href="#what-it-does"><b>Features</b></a> &nbsp;·&nbsp;
-  <a href="#themes"><b>Themes</b></a> &nbsp;·&nbsp;
-  <a href="#build"><b>Build</b></a> &nbsp;·&nbsp;
-  <a href="RELEASE_NOTES.md"><b>What’s new</b></a>
+  <a href="https://github.com/kaiwendev/onda/raw/main/app/Onda.exe"><img src="docs/art/button-download.svg" height="56" alt="Download for Windows"></a>
+  &nbsp;
+  <a href="RELEASE_NOTES.md"><img src="docs/art/button-news.svg" height="56" alt="What’s new"></a>
 </p>
 
-Onda is a native desktop music client for Spotify with a liquid glass look. Lyrics move with the song, the sound bends the way you like it, and the whole app can change its colors.
+<p align="center">
+  A native Spotify client with a liquid glass look, written in Rust.<br>
+  <sub>Early test version 0.2.0-alpha.1 · Windows 64-bit · Some things need Spotify Premium</sub>
+</p>
 
-You sign in with your own Spotify account, and some things need Premium. This is an early test version, so expect rough edges.
+<br>
 
-## Download
+<p align="center">
+  <img src="docs/art/lyrics.svg" width="100%" alt="Lyrics that move. Fifteen styles, and this one is Vine: every word grows out of the last.">
+</p>
 
-**[Download Onda for Windows](https://github.com/kaiwendev/onda/raw/main/app/Onda.exe)** (64-bit, version 0.2.0-alpha.1)
+<p align="center">
+  <img src="docs/art/card-wallpaper.svg" width="49%" alt="Your wallpaper, inside. Live, from Wallpaper Engine.">
+  <img src="docs/art/card-player.svg" width="49%" alt="Just the song. A big player with nothing in the way.">
+</p>
 
-Onda is [not signed](CODE_SIGNING.md), so Windows may warn about an unknown publisher the first time you open it.
+<p align="center">
+  <img src="docs/art/card-listening.svg" width="49%" alt="Your listening, counted only on your computer.">
+  <img src="docs/art/card-artist.svg" width="49%" alt="Every artist, with songs and albums on one page.">
+</p>
 
-There are no downloads for [Linux](LINUX.md) or [macOS](MACOS.md) yet. Their guides explain how to build it, but nobody has tried them so far.
+<p align="center">
+  <img src="docs/art/themes.svg" width="100%" alt="The sixteen moving themes: Blood Moon, Frostbite, Gold Rush, Lagoon, Matcha, Meteor, Midnight Drive, Moonlight, Onda Black, Peach Soda, Pearl, Plasma, Portal, Thunder, Toxic and Ultraviolet.">
+</p>
 
-## What it does
+<p align="center">
+  <b>Sixteen themes that move with you.</b> Or <a href="themes/README.md">make your own</a> with a small CSS file.
+</p>
+
+<br>
+
+## And there’s more
 
 | | |
-| :---: | :---: |
-| ![Lyrics in the Vine style, with the Customize panel](docs/screenshots/lyrics-customize.jpg) | ![Home with a live wallpaper](docs/screenshots/wallpaper-home.jpg) |
-| **Lyrics that move**<br>Pick a style, then change the font, color and movement | **Live wallpapers**<br>From Wallpaper Engine, on Windows |
-| ![The big player](docs/screenshots/player.jpg) | ![The page of an artist](docs/screenshots/artist.jpg) |
-| **The big player**<br>The cover and the controls, and nothing else | **Artists**<br>Popular songs and albums in one place |
-| ![Your listening](docs/screenshots/stats.jpg) | ![Liked Songs](docs/screenshots/liked-songs.jpg) |
-| **Your listening**<br>Top songs, top artists and when you listen | **Liked Songs**<br>Sort them, download them or mix them |
-
-- **Sound looks:** slowed + reverb, nightcore, 8D and more.
-- **Lyric cards:** share your favorite lines as a picture.
-- **Sing along:** karaoke with a quieter singer, a lyric quiz, and translated lyrics.
-- **Your listening:** top songs, top artists and a story of your week, month or year, counted only on your computer.
-- **Moods and smart lists:** Chill, Hype, Focus and Sad from your liked songs, and lists that fill themselves.
-- **A sound for each list:** a playlist or album can keep its own speed and effects.
-- **Quick search:** <kbd>Ctrl</kbd> + <kbd>J</kbd> finds songs, playlists, pages and actions.
-- **Music alarm:** wakes you with a list that slowly gets louder.
-- **Only on Windows:** floating lyrics on top of other apps, lyric videos, and a game mode that lets your game go first.
+| :--- | :--- |
+| **Sound looks** | Slowed + reverb, nightcore, 8D and more. Each playlist can keep its own sound. |
+| **Sing along** | Karaoke with a quieter singer, a lyric quiz and translated lyrics. |
+| **Lyric cards** | Share your favorite lines as a picture, or as a video on Windows. |
+| **Moods** | Chill, Hype, Focus and Sad, made from your liked songs. |
+| **Quick search** | <kbd>Ctrl</kbd> + <kbd>J</kbd> finds songs, playlists, pages and actions. |
+| **Music alarm** | Wakes you with a list that slowly gets louder. |
+| **Floating lyrics** | A small box on top of your other apps, on Windows. |
+| **Game mode** | Onda steps back while you play, on Windows. |
 
 The [release notes](RELEASE_NOTES.md) have the full list.
 
-## Themes
+## Download
 
-![The sixteen moving themes of Onda](docs/themes.png)
+**[Get Onda for Windows](https://github.com/kaiwendev/onda/raw/main/app/Onda.exe)** and sign in with your own Spotify account. Onda is [not signed](CODE_SIGNING.md), so Windows may warn about an unknown publisher the first time you open it.
 
-Sixteen moving themes come with the app, next to the two base looks, Onda Glass and Onda Flat. You can also [make your own](themes/README.md) with a small CSS file.
+There are no downloads for [Linux](LINUX.md) or [macOS](MACOS.md) yet. Their guides explain how to build it, but nobody has tried them so far.
 
-## Build
+<a name="build"></a>
+<details>
+<summary><b>Build it yourself</b></summary>
+<br>
 
 You need Rust 1.90 or newer. On Windows you also need the Microsoft C++ Build Tools with the Windows SDK.
 
@@ -62,10 +74,12 @@ cargo test --locked --workspace
 
 [CONTRIBUTING.md](CONTRIBUTING.md) shows where everything is in the code.
 
+</details>
+
 ## Credits
 
 Onda is designed and developed by **kaiwen** ([kaiwendev](https://github.com/kaiwendev)). The moving lyrics, moving themes and sound looks are Onda’s own, with theme backgrounds adapted from [React Bits](https://github.com/DavidHDev/react-bits).
 
 It was inspired by [Rustify](https://github.com/Davidonchik/rustify) and includes code from it, under the MIT License. Everyone else whose work is in Onda is in the [third-party notices](THIRD-PARTY-NOTICES.md).
 
-See the [license](LICENSE) for what you may do with Onda. Onda is not affiliated with, endorsed by, or sponsored by Spotify AB.
+<sub>See the [license](LICENSE) for what you may do with Onda. Onda is not affiliated with, endorsed by, or sponsored by Spotify AB.</sub>
