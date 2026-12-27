@@ -1,7 +1,7 @@
 # Contributing
 
 You need Rust 1.90 or newer and the libraries listed in
-[Build](README.md#build) and, for Linux, in [LINUX.md](LINUX.md#building-from-source).
+[Build](README.md#build-it-yourself) and, for Linux, in [LINUX.md](LINUX.md#building-from-source).
 
 ```sh
 cargo test --locked --workspace

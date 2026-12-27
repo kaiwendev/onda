@@ -9,8 +9,24 @@
 </p>
 
 <p align="center">
-  A Spotify client that bends the sound to your mood.<br>
-  <sub>Native, written in Rust · Early test version 0.2.0-alpha.1 · Windows 64-bit · Some things need Spotify Premium</sub>
+  <b>A Spotify client that bends the sound to your mood.</b>
+</p>
+
+<p align="center">
+  <img src="docs/art/badge-version.svg" alt="version: 0.2.0-alpha.1">
+  <img src="docs/art/badge-windows.svg" alt="Windows: ready">
+  <img src="docs/art/badge-others.svg" alt="macOS &amp; Linux: coming">
+  <img src="docs/art/badge-rust.svg" alt="made with: Rust">
+  <img src="docs/art/badge-languages.svg" alt="languages: 7">
+</p>
+
+<p align="center">
+  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="#features">Features</a> &nbsp;·&nbsp;
+  <a href="themes/README.md">Themes</a> &nbsp;·&nbsp;
+  <a href="#data-and-privacy">Privacy</a> &nbsp;·&nbsp;
+  <a href="LINUX.md">Linux notes</a> &nbsp;·&nbsp;
+  <a href="MACOS.md">macOS notes</a>
 </p>
 
 <br>
@@ -57,31 +73,79 @@
 
 <br>
 
-## And there’s more
+## Download
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="34%">
+      <br>
+      <img src="docs/downloads/windows.svg" width="60" alt=""><br>
+      <b>Windows</b><br>
+      <sub>64-bit · one file, no setup</sub><br><br>
+      <a href="https://github.com/kaiwendev/onda/raw/main/app/Onda.exe"><img src="docs/downloads/download.svg" width="154" alt="Download Onda for Windows"></a><br><br>
+      <a href="#installing-on-windows">How to install</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <img src="docs/downloads/macos.svg" width="60" alt=""><br>
+      <b>macOS</b><br>
+      <sub>Apple silicon &amp; Intel · 12+</sub><br><br>
+      <b>Coming</b><br><br>
+      <a href="MACOS.md">Build it yourself</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br>
+      <img src="docs/downloads/linux.svg" width="60" alt=""><br>
+      <b>Linux</b><br>
+      <sub>x86_64</sub><br><br>
+      <b>Coming</b><br><br>
+      <a href="LINUX.md#building-from-source">Build it yourself</a>
+    </td>
+  </tr>
+</table>
+
+### Installing on Windows
+
+1. Download `Onda.exe` and open it. Onda is [not signed](CODE_SIGNING.md), so Windows may warn about an unknown publisher the first time.
+2. Sign in with your own Spotify account. Some things need Premium.
+3. To keep it, choose **Settings → Install setup version**. That adds it to your Start menu. You remove it like any other app, in the Windows settings.
+
+This is an early test version, so expect rough edges.
+
+## Features
 
 | | |
 | :--- | :--- |
-| **Sing along** | Karaoke with a quieter singer, a lyric quiz and translated lyrics. |
-| **Lyric cards** | Share your favorite lines as a picture, or as a video on Windows. |
+| **Sound looks** | Slowed + reverb, Deep & dreamy, Nightcore, 8D, Karaoke and Late night, with sliders for your own. |
+| **Moods** | Chill, Hype, Focus and Sad from your liked songs, and lists that fill themselves. |
+| **Lyrics** | Fifteen styles, a lyric quiz, translations, and lyric cards to share. |
+| **Equalizer** | Presets, a limiter, a spectrum, and effects such as Underwater, Lo-Fi and Echo. |
+| **Mixes** | Songs of a playlist blend into each other on the beat. |
+| **Your listening** | Top songs and artists, and a story of your week, month or year. |
 | **Quick search** | <kbd>Ctrl</kbd> + <kbd>J</kbd> finds songs, playlists, pages and actions. |
 | **Music alarm** | Wakes you with a list that slowly gets louder. |
-| **Floating lyrics** | A small box on top of your other apps, on Windows. |
-| **Game mode** | Onda steps back while you play, on Windows. |
+| **Spotify Connect** | Control Onda from your phone, or your other devices from Onda. In beta. |
+| **Discord** | Show your friends what you are playing. |
+| **Only on Windows** | Live wallpapers, floating lyrics, lyric videos and game mode. |
+| **Languages** | English, German, Spanish, French, Indonesian, Polish and Russian. |
 
 The [release notes](RELEASE_NOTES.md) have the full list.
 
-## Download
+## Data and privacy
 
-**[Get Onda for Windows](https://github.com/kaiwendev/onda/raw/main/app/Onda.exe)** and sign in with your own Spotify account. Onda is [not signed](CODE_SIGNING.md), so Windows may warn about an unknown publisher the first time you open it.
+- **On your computer:** your sign-in, settings and listening numbers stay in Onda’s own folder: `%LOCALAPPDATA%\onda` on Windows, `~/Library/Application Support/onda` on macOS and `~/.local/share/onda` on Linux.
+- **With Spotify:** Spotify Connect is on at first. It tells Spotify what you play, so your phone can control Onda. You can turn it off in the settings.
+- **Translated lyrics:** off at first. When you turn them on, the words of a song go to the free service MyMemory. Nothing about you is sent.
 
-There are no downloads for [Linux](LINUX.md) or [macOS](MACOS.md) yet. Their guides explain how to build it, but nobody has tried them so far.
+## Limits
 
-<a name="build"></a>
-<details>
-<summary><b>Build it yourself</b></summary>
-<br>
+- Music videos and video podcasts do not play.
+- Onda does not update itself yet. Look here for new versions.
+- Spotify Connect is in beta.
 
-You need Rust 1.90 or newer. On Windows you also need the Microsoft C++ Build Tools with the Windows SDK.
+## Build it yourself
+
+You need Rust 1.90 or newer. On Windows you also need the Microsoft C++ Build Tools with the Windows SDK. [LINUX.md](LINUX.md#building-from-source) and [MACOS.md](MACOS.md) say what the others need.
 
 ```sh
 cargo run --release -p onda
@@ -89,8 +153,6 @@ cargo test --locked --workspace
 ```
 
 [CONTRIBUTING.md](CONTRIBUTING.md) shows where everything is in the code.
-
-</details>
 
 ## Credits
 
