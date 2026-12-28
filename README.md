@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kaiwendev/onda/raw/main/app/Onda.exe"><img src="docs/art/button-download.svg" height="56" alt="Download for Windows"></a>
+  <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64-Setup.exe"><img src="docs/art/button-download.svg" height="56" alt="Download for Windows"></a>
   &nbsp;
   <a href="RELEASE_NOTES.md"><img src="docs/art/button-news.svg" height="56" alt="What’s new"></a>
 </p>
@@ -86,8 +86,8 @@ https://github.com/user-attachments/assets/c7e88051-aa90-45ef-9170-0b95684aaf00
       <br>
       <img src="docs/downloads/windows.svg" width="60" alt=""><br>
       <b>Windows</b><br>
-      <sub>64-bit · one file, no setup</sub><br><br>
-      <a href="https://github.com/kaiwendev/onda/raw/main/app/Onda.exe"><img src="docs/downloads/download.svg" width="154" alt="Download Onda for Windows"></a><br><br>
+      <sub>64-bit · with setup</sub><br><br>
+      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64-Setup.exe"><img src="docs/downloads/download.svg" width="154" alt="Download Onda for Windows"></a><br><br>
       <a href="#installing-on-windows">How to install</a>
     </td>
     <td align="center" valign="top" width="33%">
@@ -114,9 +114,11 @@ https://github.com/user-attachments/assets/c7e88051-aa90-45ef-9170-0b95684aaf00
 
 ### Installing on Windows
 
-1. Download `Onda.exe` and open it. Onda is [not signed](CODE_SIGNING.md), so Windows may warn about an unknown publisher the first time.
+1. Download the [setup version](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64-Setup.exe), open it and choose **Install**. That adds Onda to your Start menu. Onda is [not signed](CODE_SIGNING.md), so Windows may warn about an unknown publisher the first time.
 2. Sign in with your own Spotify account. Some things need Premium.
-3. To keep it, choose **Settings → Install setup version**. That adds it to your Start menu. You remove it like any other app, in the Windows settings.
+3. To remove Onda, use the Windows settings, like with any other app.
+
+Rather not install anything? The [single file](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64.exe) just opens. You can still install it later in **Settings → Install setup version**.
 
 This is an early test version, so expect rough edges.
 
