@@ -1,0 +1,50 @@
+name: Something is wrong
+description: Onda crashed, looks odd or does not do what it should.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for telling us. Please do not post your password or sign-in details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did Onda do? A picture or video helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your system
+      options:
+        - Windows 11
+        - Windows 10
+        - Ubuntu
+        - Debian
+        - Fedora
+        - Arch or Manjaro
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Onda version
+      placeholder: 0.2.0-alpha.1
+    validations:
+      required: true
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again?
+      options:
+        - Every time
+        - Sometimes
+        - Only once
+        - I have not tried
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Your graphics card, headphones, or the song it happened with.
