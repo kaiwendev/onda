@@ -1,147 +1,14 @@
-<p align="center">
-  <img src="docs/art/hero.svg" width="100%" alt="Onda. Your music, your mood. The home page of the app, with waves flowing behind it.">
-</p>
+<p align="center"><img src="docs/page/hero.webp" width="100%" align="top" alt="Onda. Bend the sound to your mood. A Spotify app for your computer. Slow songs down, spin them around you, and watch the lyrics perform."><a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64-Setup.exe"><img src="docs/page/btn-download.webp" width="50%" align="top" alt="Download for Windows"></a><a href="http://ondamusic.xyz"><img src="docs/page/btn-website.webp" width="50%" align="top" alt="Open the website"></a><img src="docs/page/win.webp" width="100%" align="top" alt="The big player of Onda with a large cover, on a moving violet background."></p>
 
 <p align="center">
-  <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64-Setup.exe"><img src="docs/art/button-download.svg" height="56" alt="Download for Windows"></a>
-  &nbsp;
-  <a href="RELEASE_NOTES.md"><img src="docs/art/button-news.svg" height="56" alt="What’s new"></a>
+  <b><a href="#download">Download</a></b> &nbsp;·&nbsp; <a href="#features">Everything inside</a> &nbsp;·&nbsp; <a href="#data-and-privacy">Privacy</a> &nbsp;·&nbsp; <a href="themes/README.md">Make a theme</a> &nbsp;·&nbsp; <a href="RELEASE_NOTES.md">What’s new</a>
 </p>
-
-<p align="center">
-  <b>A Spotify client that bends the sound to your mood.</b>
-</p>
-
-<p align="center">
-  <img src="docs/art/badge-version.svg" alt="version: 0.2.0-alpha.1">
-  <img src="docs/art/badge-windows.svg" alt="Windows: ready">
-  <img src="docs/art/badge-linux.svg" alt="Linux: early test">
-  <img src="docs/art/badge-macos.svg" alt="macOS: early test">
-  <img src="docs/art/badge-rust.svg" alt="made with: Rust">
-  <img src="docs/art/badge-languages.svg" alt="languages: 7">
-</p>
-
-<p align="center">
-  <a href="http://ondamusic.xyz"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
-  <a href="#features">Features</a> &nbsp;·&nbsp;
-  <a href="themes/README.md">Themes</a> &nbsp;·&nbsp;
-  <a href="#data-and-privacy">Privacy</a> &nbsp;·&nbsp;
-  <a href="LINUX.md">Linux notes</a> &nbsp;·&nbsp;
-  <a href="MACOS.md">macOS notes</a>
-</p>
-
-<br>
 
 https://github.com/user-attachments/assets/de7224fe-c2d1-4b92-b998-7874da8d3664
 
-<br>
-
-<p align="center">
-  <img src="docs/art/sound.svg" width="100%" alt="Bend the sound. One tap changes how any song feels: Slowed + reverb at 0.85× speed, Deep &amp; dreamy at 0.78×, Nightcore at 1.25×, 8D all around you, and Late night, warm and quiet.">
-</p>
-
-<p align="center">
-  <b>Make it yours.</b> Set the speed, reverb, room size, bass, warmth and 8D circle yourself,<br>and let each playlist or album keep its own sound.
-</p>
-
-<p align="center">
-  <img src="docs/art/moods.svg" width="100%" alt="What’s the mood? Onda builds the list from your own liked songs. Chill: slow and easy. Hype: fast, 122 BPM and up. Focus: a steady beat. Sad: slow, in a minor key.">
-</p>
-
-<p align="center">
-  <b>And lists that fill themselves:</b> forgotten favorites, most played this month,<br>newly liked, and liked but never played.
-</p>
-
-<br>
-
-<p align="center">
-  <img src="docs/art/lyrics.svg" width="100%" alt="Lyrics that move. Fifteen styles, and this one is Vine: every word grows out of the last.">
-</p>
-
-<p align="center">
-  <img src="docs/live/lyrics-tunnel.webp" width="32%" alt="Tunnel, filmed in the app: words fly towards you out of a purple tunnel.">
-  <img src="docs/live/lyrics-slam.webp" width="32%" alt="Slam, filmed in the app: every word lands hard.">
-  <img src="docs/live/lyrics-stardust.webp" width="32%" alt="Stardust, filmed in the app: words appear out of glitter and blow away.">
-</p>
-
-<p align="center">
-  <b>Pick the one that fits the song,</b> or change it until it does.
-</p>
-
-<br>
-
-<p align="center">
-  <img src="docs/art/card-wallpaper.svg" width="49%" alt="Your wallpaper, inside. Live, from Wallpaper Engine.">
-  <img src="docs/art/card-player.svg" width="49%" alt="Just the song. A big player with nothing in the way.">
-</p>
-
-<p align="center">
-  <img src="docs/art/card-listening.svg" width="49%" alt="Your listening, counted only on your computer.">
-  <img src="docs/art/card-artist.svg" width="49%" alt="Every artist, with songs and albums on one page.">
-</p>
-
-<p align="center">
-  <img src="docs/art/themes.svg" width="100%" alt="The sixteen moving themes: Blood Moon, Frostbite, Gold Rush, Lagoon, Matcha, Meteor, Midnight Drive, Moonlight, Onda Black, Peach Soda, Pearl, Plasma, Portal, Thunder, Toxic and Ultraviolet.">
-</p>
-
-<p align="center">
-  <b>Sixteen themes that move with you.</b> Or <a href="themes/README.md">make your own</a> with a small CSS file.
-</p>
-
-<br>
-
-<p align="center">
-  <img src="docs/live/vinyl.webp" width="32%" alt="Vinyl covers: the cover becomes a record that turns.">
-  <img src="docs/live/halo.webp" width="32%" alt="Light show: a ring of light around the cover moves with the music.">
-  <img src="docs/live/quiz.webp" width="32%" alt="Lyric quiz: guess the hidden word before it is sung.">
-</p>
-
-<p align="center">
-  <img src="docs/live/karaoke.webp" width="32%" alt="Karaoke: every word fills as it is sung.">
-  <img src="docs/live/search.webp" width="32%" alt="Quick search: type a few letters to find songs, artists, albums and playlists.">
-  <img src="docs/live/lyric-card.webp" width="32%" alt="Lyric cards: pick the lines, pick a look, and save the picture.">
-</p>
-
-<p align="center">
-  <b>All filmed in the app.</b> The songs in these clips are made up.
-</p>
-
-<br>
+<p align="center"><img src="docs/page/sound.webp" width="100%" align="top" alt="One song. Bend it. A wave of light changes with each sound look. Slowed + reverb: 0.85× speed, big room. Nightcore: 1.25× speed, lifted. 8D: it circles your head. Deep &amp; dreamy: 0.78× speed, far away. Late night: warm and quiet."><img src="docs/page/moods.webp" width="100%" align="top" alt="Your liked songs, sorted by feeling. Chill: slow and easy. Hype: fast, 122 BPM and up. Focus: a steady beat. Sad: slow, in a minor key."><img src="docs/page/lyrics.webp" width="100%" align="top" alt="Lyrics that perform. Four of the fifteen styles, filmed in the app: Tunnel, Slam, Stardust and Vine."><a href="themes/README.md"><img src="docs/page/themes.webp" width="100%" align="top" alt="Sixteen worlds. The moving themes: Blood Moon, Frostbite, Gold Rush, Lagoon, Matcha, Meteor, Midnight Drive, Moonlight, Onda Black, Peach Soda, Pearl, Plasma, Portal, Thunder, Toxic and Ultraviolet."></a><img src="docs/page/player.webp" width="100%" align="top" alt="Covers come alive, as a turning record or inside a ring of light. Below: karaoke, the lyric quiz and lyric cards."><img src="docs/page/get.webp" width="100%" align="top" alt="Take it home."><a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64-Setup.exe"><img src="docs/page/get-windows.webp" width="34.6667%" align="top" alt="Windows: setup, ready"></a><a href="#installing-on-linux"><img src="docs/page/get-linux.webp" width="30.6666%" align="top" alt="Linux: early test"></a><a href="#installing-on-macos"><img src="docs/page/get-macos.webp" width="34.6667%" align="top" alt="macOS: early test"></a><img src="docs/page/end.webp" width="100%" align="top" alt="Onda"></p>
 
 ## Download
-
-<table align="center">
-  <tr>
-    <td align="center" valign="top" width="34%">
-      <br>
-      <img src="docs/downloads/windows.svg" width="60" alt=""><br>
-      <b>Windows</b><br>
-      <sub>64-bit · with setup</sub><br><br>
-      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64-Setup.exe"><img src="docs/downloads/download.svg" width="154" alt="Download Onda for Windows"></a><br><br>
-      <a href="#installing-on-windows">How to install</a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <br>
-      <img src="docs/downloads/macos.svg" width="60" alt=""><br>
-      <b>macOS</b><br>
-      <sub>Apple silicon &amp; Intel · early test</sub><br><br>
-      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-macos-universal.zip"><img src="docs/downloads/download.svg" width="154" alt="Download Onda for macOS"></a><br><br>
-      <a href="#installing-on-macos">How to install</a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <br>
-      <img src="docs/downloads/linux.svg" width="60" alt=""><br>
-      <b>Linux</b><br>
-      <sub>64-bit · early test version</sub><br><br>
-      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda_0.2.0-alpha.1_amd64.deb"><b>Ubuntu / Debian</b> · DEB</a><br>
-      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda-0.2.0-alpha.1-1.x86_64.rpm"><b>Fedora</b> · RPM</a><br>
-      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda-0.2.0-alpha.1-1-x86_64.pkg.tar.zst"><b>Arch / Manjaro</b> · PKG</a><br>
-      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-x86_64.AppImage"><b>Others</b> · AppImage</a><br><br>
-      <a href="#installing-on-linux">How to install</a>
-    </td>
-  </tr>
-</table>
 
 ### Installing on Windows
 
@@ -165,12 +32,12 @@ This is an early test version that one person has tried so far, so please [say h
 
 Download the file for your system, open a terminal in that folder, and run its line:
 
-| Your system | Command |
-| :--- | :--- |
-| Ubuntu 24.04+, Debian 13+ | `sudo apt install ./onda_0.2.0-alpha.1_amd64.deb` |
-| Fedora | `sudo dnf install ./onda-0.2.0-alpha.1-1.x86_64.rpm` |
-| Arch, Manjaro | `sudo pacman -U ./onda-0.2.0-alpha.1-1-x86_64.pkg.tar.zst` |
-| Others | `chmod +x Onda-0.2.0-alpha.1-x86_64.AppImage && ./Onda-0.2.0-alpha.1-x86_64.AppImage` |
+| Your system | File | Command |
+| :--- | :--- | :--- |
+| Ubuntu 24.04+, Debian 13+ | [DEB](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda_0.2.0-alpha.1_amd64.deb) | `sudo apt install ./onda_0.2.0-alpha.1_amd64.deb` |
+| Fedora | [RPM](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda-0.2.0-alpha.1-1.x86_64.rpm) | `sudo dnf install ./onda-0.2.0-alpha.1-1.x86_64.rpm` |
+| Arch, Manjaro | [PKG](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/onda-0.2.0-alpha.1-1-x86_64.pkg.tar.zst) | `sudo pacman -U ./onda-0.2.0-alpha.1-1-x86_64.pkg.tar.zst` |
+| Others | [AppImage](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-x86_64.AppImage) | `chmod +x Onda-0.2.0-alpha.1-x86_64.AppImage && ./Onda-0.2.0-alpha.1-x86_64.AppImage` |
 
 Onda opens on Ubuntu, Debian, Fedora and Arch. Sound and signing in have not been tried on Linux yet, so please [say how it goes](https://github.com/kaiwendev/onda/issues). [All Linux files](https://github.com/kaiwendev/onda/releases/tag/v0.2.0-alpha.1), with a Flatpak, a Snap and checksums, are in the release.
 
