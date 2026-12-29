@@ -22,6 +22,7 @@
 </p>
 
 <p align="center">
+  <a href="http://ondamusic.xyz"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="themes/README.md">Themes</a> &nbsp;·&nbsp;
@@ -59,6 +60,18 @@ https://github.com/user-attachments/assets/de7224fe-c2d1-4b92-b998-7874da8d3664
 </p>
 
 <p align="center">
+  <img src="docs/live/lyrics-tunnel.webp" width="32%" alt="Tunnel, filmed in the app: words fly towards you out of a purple tunnel.">
+  <img src="docs/live/lyrics-slam.webp" width="32%" alt="Slam, filmed in the app: every word lands hard.">
+  <img src="docs/live/lyrics-stardust.webp" width="32%" alt="Stardust, filmed in the app: words appear out of glitter and blow away.">
+</p>
+
+<p align="center">
+  <b>Pick the one that fits the song,</b> or change it until it does.
+</p>
+
+<br>
+
+<p align="center">
   <img src="docs/art/card-wallpaper.svg" width="49%" alt="Your wallpaper, inside. Live, from Wallpaper Engine.">
   <img src="docs/art/card-player.svg" width="49%" alt="Just the song. A big player with nothing in the way.">
 </p>
@@ -74,6 +87,24 @@ https://github.com/user-attachments/assets/de7224fe-c2d1-4b92-b998-7874da8d3664
 
 <p align="center">
   <b>Sixteen themes that move with you.</b> Or <a href="themes/README.md">make your own</a> with a small CSS file.
+</p>
+
+<br>
+
+<p align="center">
+  <img src="docs/live/vinyl.webp" width="32%" alt="Vinyl covers: the cover becomes a record that turns.">
+  <img src="docs/live/halo.webp" width="32%" alt="Light show: a ring of light around the cover moves with the music.">
+  <img src="docs/live/quiz.webp" width="32%" alt="Lyric quiz: guess the hidden word before it is sung.">
+</p>
+
+<p align="center">
+  <img src="docs/live/karaoke.webp" width="32%" alt="Karaoke: every word fills as it is sung.">
+  <img src="docs/live/search.webp" width="32%" alt="Quick search: type a few letters to find songs, artists, albums and playlists.">
+  <img src="docs/live/lyric-card.webp" width="32%" alt="Lyric cards: pick the lines, pick a look, and save the picture.">
+</p>
+
+<p align="center">
+  <b>All filmed in the app.</b> The songs in these clips are made up.
 </p>
 
 <br>
