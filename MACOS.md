@@ -1,9 +1,11 @@
 # Onda for macOS
 
-> There are no Onda downloads or packages yet, and nothing in this guide has been tried.
+> This is an early test version. One person has tried the app on a Mac so far.
+> Building on a Mac, the DMG, the updater and the Release workflow for macOS have not been tried yet.
 
-Download the universal DMG or ZIP from [Releases](https://github.com/kaiwendev/onda/releases/latest).
-Both support Apple Silicon and Intel Macs running macOS 12 or later.
+Download the [universal ZIP](https://github.com/kaiwendev/onda/releases/tag/v0.2.0-alpha.1) from the test release.
+It is for Apple Silicon and Intel Macs, and is made for macOS 12 or later. There is no DMG yet, and `onda-cli` is not in the ZIP.
+See the [installation steps](https://github.com/kaiwendev/onda#installing-on-macos).
 
 ## Building with GitHub Actions
 
@@ -31,17 +33,20 @@ This creates a single-architecture app, DMG, and ZIP in `dist/macos/`.
 
 ## Running on a Mac
 
-Open the `.dmg`, drag **Onda** into `Applications`, and launch it. The app is
+Open the ZIP, drag **Onda** into `Applications`, and launch it. The app is
 **ad-hoc signed** (no paid Developer ID), so macOS may warn that the developer
 cannot be verified on first launch:
 
-- right-click `Onda.app` → **Open** → **Open**; or
+- open **System Settings → Privacy & Security** and click **Open Anyway**;
+- on older versions of macOS, right-click `Onda.app` → **Open** → **Open**; or
 - `xattr -dr com.apple.quarantine /Applications/Onda.app`.
 
 Distribution without Gatekeeper warnings requires a Developer ID and
 notarization (`xcrun notarytool submit ...`).
 
 ## Auto-updates
+
+> Onda does not update itself yet. This is how it is meant to work.
 
 The app checks GitHub Releases (`/repos/kaiwendev/onda/releases/latest`)
 and shows an iOS-style update sheet with **Update Now** / **Not Now** buttons.

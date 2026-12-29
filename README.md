@@ -16,7 +16,7 @@
   <img src="docs/art/badge-version.svg" alt="version: 0.2.0-alpha.1">
   <img src="docs/art/badge-windows.svg" alt="Windows: ready">
   <img src="docs/art/badge-linux.svg" alt="Linux: early test">
-  <img src="docs/art/badge-macos.svg" alt="macOS: coming">
+  <img src="docs/art/badge-macos.svg" alt="macOS: early test">
   <img src="docs/art/badge-rust.svg" alt="made with: Rust">
   <img src="docs/art/badge-languages.svg" alt="languages: 7">
 </p>
@@ -125,9 +125,9 @@ https://github.com/user-attachments/assets/de7224fe-c2d1-4b92-b998-7874da8d3664
       <br>
       <img src="docs/downloads/macos.svg" width="60" alt=""><br>
       <b>macOS</b><br>
-      <sub>Apple silicon &amp; Intel · 12+</sub><br><br>
-      <b>Coming</b><br><br>
-      <a href="MACOS.md">Build it yourself</a>
+      <sub>Apple silicon &amp; Intel · early test</sub><br><br>
+      <a href="https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-macos-universal.zip"><img src="docs/downloads/download.svg" width="154" alt="Download Onda for macOS"></a><br><br>
+      <a href="#installing-on-macos">How to install</a>
     </td>
     <td align="center" valign="top" width="33%">
       <br>
@@ -152,6 +152,14 @@ https://github.com/user-attachments/assets/de7224fe-c2d1-4b92-b998-7874da8d3664
 Rather not install anything? The [single file](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-windows-x86_64.exe) just opens. You can still install it later in **Settings → Install setup version**.
 
 This is an early test version, so expect rough edges.
+
+### Installing on macOS
+
+1. Download the [ZIP](https://github.com/kaiwendev/onda/releases/download/v0.2.0-alpha.1/Onda-0.2.0-alpha.1-macos-universal.zip), open it and drag **Onda** into **Applications**. It is made for macOS 12 or newer.
+2. Open Onda. It has no Apple developer ID, so macOS says that it cannot check the developer. Close the message, go to **System Settings → Privacy & Security** and click **Open Anyway**. On older versions of macOS, right-click Onda and choose **Open**.
+3. Sign in with your own Spotify account.
+
+This is an early test version that one person has tried so far, so please [say how it goes](https://github.com/kaiwendev/onda/issues). [macOS notes](MACOS.md) has more.
 
 ### Installing on Linux
 
